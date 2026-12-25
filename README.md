@@ -19,7 +19,7 @@ Vengo de la ciencia de datos y trabajo con foco en producto. Ayudo a organizacio
 | Proyecto | Qué resuelve | Tecnología | Código |
 |---|---|---|---|
 | [**Mapeador de ecosistemas territoriales**](https://github.com/oriol1424/eocosistem_mapper) | Cuatro agentes investigan una zona y clasifican empresas, academia, administración y sociedad civil. Verifican la ubicación con el polígono real y entregan un Excel con una hoja por categoría. | Python, Streamlit, Groq, Gemini, OpenAI o Claude, Shapely | público |
-| [**Anonimizador**](https://github.com/oriol1424/anonimizador) | Anonimiza Word y PDF, también escaneados, en local, para que un despacho pueda usar IA sin exponer datos de clientes. | PySide6, OCR, ONNX | público |
+| [**Anonimizador**](https://github.com/oriol1424/anonimizador) | Anonimiza Word y PDF, también escaneados, en local, para que un despacho de abogados pueda usar IA sin exponer datos de clientes. | PySide6, OCR, ONNX | público |
 | **Cercador de Jurisprudència** | Buscador de jurisprudencia y legislación andorrana con análisis del caso e IA local opcional. Los documentos no salen del ordenador. | SQLite FTS5, embeddings, llama.cpp | privado |
 | **Chronos** | Control horario multiempresa para el sector de la construcción, con los datos aislados por empresa. | TypeScript, PostgreSQL | privado |
 
