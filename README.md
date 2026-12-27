@@ -11,15 +11,15 @@ Vengo de la ciencia de datos y trabajo con foco en producto. Ayudo a organizacio
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cases-dark.svg">
-  <img alt="Cuatro proyectos: mapeador de ecosistemas con 4 agentes, predicción electoral con 6,53 escaños de error, previsión del 911 con MAPE 8,1 % y detección de melanomas con AUC 0,961" src="assets/cases-light.svg" width="100%">
+  <img alt="Cuatro proyectos: anonimizador de documentos 100 % local, predicción electoral con 6,53 escaños de error, previsión del 911 con MAPE 8,1 % y detección de melanomas con AUC 0,961" src="assets/cases-light.svg" width="100%">
 </picture>
 
 ## Soluciones de IA para empresas
 
 | Proyecto | Qué resuelve | Tecnología | Código |
 |---|---|---|---|
-| [**Mapeador de ecosistemas territoriales**](https://github.com/oriol1424/eocosistem_mapper) | Cuatro agentes investigan una zona y clasifican empresas, academia, administración y sociedad civil. Verifican la ubicación con el polígono real y entregan un Excel con una hoja por categoría. | Python, Streamlit, Groq, Gemini, OpenAI o Claude, Shapely | público |
 | [**Anonimizador**](https://github.com/oriol1424/anonimizador) | Anonimiza Word y PDF, también escaneados, en local, para que un despacho de abogados pueda usar IA sin exponer datos de clientes. | PySide6, OCR, ONNX | público |
+| [**Mapeador de ecosistemas territoriales**](https://github.com/oriol1424/eocosistem_mapper) | Cuatro agentes investigan una zona y clasifican empresas, academia, administración y sociedad civil. Verifican la ubicación con el polígono real y entregan un Excel con una hoja por categoría. | Python, Streamlit, Groq, Gemini, OpenAI o Claude, Shapely | público |
 | **Cercador de Jurisprudència** | Buscador de jurisprudencia y legislación andorrana con análisis del caso e IA local opcional. Los documentos no salen del ordenador. | SQLite FTS5, embeddings, llama.cpp | privado |
 | **Chronos** | ERP multiempresa para constructoras, nacido de un proyecto real en producción. Incluye fichaje desde el móvil, obras y tareas, maquinaria, presupuestos y facturación, horas extra y prenómina, ausencias, proveedores y gastos, paneles y exportación a Excel. Los datos de cada empresa están aislados, y lo construyó un equipo de agentes con revisiones de seguridad. | TypeScript, Supabase (PostgreSQL), Claude Code | privado |
 | **Web para una pyme de reparación de máquinas de coser** | Web bilingüe (castellano y catalán) en WordPress con tema propio. Tiene formulario para pedir reparaciones con fotos y antispam, WhatsApp, mapa y analítica que solo se activan con consentimiento. Cumple LSSI, RGPD y cookies, y la accesibilidad WCAG 2.2 AA. Pasa 194 pruebas automáticas y la construyó un equipo de agentes (contenidos, diseño, maquetación, integraciones y revisión crítica). | WordPress, PHP, Playwright, Claude Code | privado |
